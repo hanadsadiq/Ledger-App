@@ -1,0 +1,11 @@
+{
+  "name": "Ledger",
+  "short_name": "Ledger",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F4EE",
+  "theme_color": "#1B1D18",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
